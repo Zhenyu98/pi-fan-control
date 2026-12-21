@@ -455,7 +455,7 @@ No runtime network access is required.
 
 ## License
 
-This project is released under the MIT License. See [LICENSE](LICENSE).
+Released under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
 
 ## Acknowledgements
 

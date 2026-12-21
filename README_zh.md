@@ -337,7 +337,7 @@ agent-setup.md
 
 ## License
 
-本项目使用 MIT License，见 [LICENSE](LICENSE)。
+本项目采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。
 
 ## Acknowledgements
 
